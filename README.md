@@ -4,7 +4,7 @@ A personal resume website built using HTML, CSS, and JavaScript and deployed on 
 
 ## Live Website
 
-**Website:** https://d3lggqube5qqrz.cloudfront.net
+**Website:** https://d7iqtzuaui01i.cloudfront.net/
 
 ## Technologies Used
 
